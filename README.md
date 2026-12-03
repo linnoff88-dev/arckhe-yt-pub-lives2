@@ -1,11 +1,11 @@
 # yt-pub-lives2
 
-![yt-pub-lives2 Banner](assets/banner.jpg)
+![yt-pub-lives2 Banner](capa/capa.png)
 
 Pipeline automatizado para cortar lives do YouTube em clips por topico e publicar em outro canal.
 
-**Canal de origem** (lives): [INEMA TDS](https://www.youtube.com/@inematdsx) (`UC2QbQDyPKuHk93dwo5iq3Sw`)
-**Canal de destino** (clips): [INEMA TIA](https://www.youtube.com/@InemaTIA) (`UCavuQHkxBSAZbzRoOm6Gq4g`)
+**Canal de origem** (lives): [ARCKHÉ AI](https://www.youtube.com/@linnoff88-devx) (`UC2QbQDyPKuHk93dwo5iq3Sw`)
+**Canal de destino** (clips): [ARCKHÉ AI TIA](https://www.youtube.com/@InemaTIA) (`UCavuQHkxBSAZbzRoOm6Gq4g`)
 
 ## Fluxo
 
@@ -65,7 +65,7 @@ yt-pub-lives2/
 ## Instalacao
 
 ```bash
-git clone git@github.com:inematds/yt-pub-lives2.git
+git clone git@github.com:linnoff88-dev/yt-pub-lives2.git
 cd yt-pub-lives2
 bash setup.sh
 ```
@@ -223,9 +223,9 @@ yt-publish video.mp4 --title "Titulo" --description "Desc" --privacy unlisted --
 |---|---|---|
 | Config | Global (`~/.config/gws/`) | Local (`./config/`) |
 | Porta | 8090 | 8091 |
-| Canal destino | Mesmo da origem | Diferente (INEMA TIA) |
+| Canal destino | Mesmo da origem | Diferente (ARCKHÉ AI TIA) |
 | Auth | Via CLI `gws` | Script `yt-auth` standalone |
-| Repositorio | `inematds/yt-pub-lives` | `inematds/yt-pub-lives2` |
+| Repositorio | `linnoff88-dev/yt-pub-lives` | `linnoff88-dev/yt-pub-lives2` |
 
 ## Tecnologias
 
@@ -238,4 +238,4 @@ yt-publish video.mp4 --title "Titulo" --description "Desc" --privacy unlisted --
 
 ## Licenca
 
-Uso interno — INEMA TDS (@inematdsx)
+Uso interno — ARCKHÉ AI (@linnoff88-devx)

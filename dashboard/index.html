@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lives & Clips Dashboard</title>
@@ -14,7 +15,7 @@
     --accent: #6366f1;
     --accent-hover: #818cf8;
     --green: #22c55e;
-    --yellow: #eab308;
+    --yellow: #6c67bd;
     --red: #ef4444;
     --blue: #3b82f6;
   }
@@ -1016,7 +1017,7 @@
           </div>
           <div class="config-field">
             <label>Texto da Marca</label>
-            <input type="text" id="cfgThumbBrand" value="INEMA TDS" placeholder="INEMA TDS">
+            <input type="text" id="cfgThumbBrand" value="ARCKHÉ AI" placeholder="ARCKHÉ AI">
           </div>
         </div>
         <div class="config-grid" style="grid-template-columns: 1fr 1fr 1fr; margin-top:8px;">
@@ -1122,7 +1123,7 @@
           <button class="small preset-btn" data-preset="minimal" onclick="applyThumbPreset('minimal')" style="padding:4px 10px;font-size:0.75em;background:#fafafa;color:#222;border:1px solid #ccc;">Minimal</button>
         </div>
         <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:8px;">
-          <button class="small preset-btn" data-preset="cinematic" onclick="applyThumbPreset('cinematic')" style="padding:4px 10px;font-size:0.75em;background:#0D0D1A;color:#F5A623;border:1px solid #F5A623;">Cinematic</button>
+          <button class="small preset-btn" data-preset="carckhetic" onclick="applyThumbPreset('carckhetic')" style="padding:4px 10px;font-size:0.75em;background:#0D0D1A;color:#F5A623;border:1px solid #F5A623;">Carckhetic</button>
           <button class="small preset-btn" data-preset="gradient" onclick="applyThumbPreset('gradient')" style="padding:4px 10px;font-size:0.75em;background:#0F0F0F;color:#BF00FF;border:1px solid #8B00FF;">Gradient</button>
           <button class="small preset-btn" data-preset="splitscreen" onclick="applyThumbPreset('splitscreen')" style="padding:4px 10px;font-size:0.75em;background:linear-gradient(90deg,#E63946 50%,#1D3557 50%);color:#fff;border:1px solid #fff;">Split</button>
           <button class="small preset-btn" data-preset="colorpop" onclick="applyThumbPreset('colorpop')" style="padding:4px 10px;font-size:0.75em;background:#222;color:#FF1C1C;border:1px solid #FF1C1C;">ColorPop</button>
@@ -1146,7 +1147,7 @@
             <option value="tutorial">Tutorial</option>
             <option value="breaking">Breaking News</option>
             <option value="minimal">Minimalista</option>
-            <option value="cinematic">Cinematic</option>
+            <option value="carckhetic">Carckhetic</option>
             <option value="gradient">Gradient</option>
             <option value="splitscreen">Split VS</option>
             <option value="colorpop">Color Pop</option>
@@ -1376,7 +1377,7 @@
         <div class="config-grid" style="grid-template-columns: 1fr 1fr 1fr 1fr;">
           <div class="config-field">
             <label>Texto da marca</label>
-            <input type="text" id="cfgDesignBrand" value="INEMA TDS" placeholder="INEMA TDS">
+            <input type="text" id="cfgDesignBrand" value="ARCKHÉ AI" placeholder="ARCKHÉ AI">
             <div class="hint">Nome exibido no canto da thumbnail</div>
           </div>
           <div class="config-field">
@@ -1434,7 +1435,7 @@
           <div style="display:flex;flex-direction:column;align-items:center;gap:1px;"><button class="small preset-btn" data-preset="minimal" onclick="applyThumbPreset('minimal')" style="padding:3px 8px;font-size:0.7em;background:#fafafa;color:#222;border:1px solid #ccc;">Minimal</button><input type="checkbox" class="random-preset" data-preset="minimal" title="Random"></div>
         </div>
         <div style="display:flex;gap:3px;flex-wrap:wrap;margin-bottom:6px;">
-          <div style="display:flex;flex-direction:column;align-items:center;gap:1px;"><button class="small preset-btn" data-preset="cinematic" onclick="applyThumbPreset('cinematic')" style="padding:3px 8px;font-size:0.7em;background:#0D0D1A;color:#F5A623;border:1px solid #F5A623;">Cinematic</button><input type="checkbox" class="random-preset" data-preset="cinematic" title="Random"></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:1px;"><button class="small preset-btn" data-preset="carckhetic" onclick="applyThumbPreset('carckhetic')" style="padding:3px 8px;font-size:0.7em;background:#0D0D1A;color:#F5A623;border:1px solid #F5A623;">Carckhetic</button><input type="checkbox" class="random-preset" data-preset="carckhetic" title="Random"></div>
           <div style="display:flex;flex-direction:column;align-items:center;gap:1px;"><button class="small preset-btn" data-preset="gradient" onclick="applyThumbPreset('gradient')" style="padding:3px 8px;font-size:0.7em;background:#0F0F0F;color:#BF00FF;border:1px solid #8B00FF;">Gradient</button><input type="checkbox" class="random-preset" data-preset="gradient" title="Random"></div>
           <div style="display:flex;flex-direction:column;align-items:center;gap:1px;"><button class="small preset-btn" data-preset="splitscreen" onclick="applyThumbPreset('splitscreen')" style="padding:3px 8px;font-size:0.7em;background:linear-gradient(90deg,#E63946 50%,#1D3557 50%);color:#fff;border:1px solid #fff;">Split</button><input type="checkbox" class="random-preset" data-preset="splitscreen" title="Random"></div>
           <div style="display:flex;flex-direction:column;align-items:center;gap:1px;"><button class="small preset-btn" data-preset="colorpop" onclick="applyThumbPreset('colorpop')" style="padding:3px 8px;font-size:0.7em;background:#222;color:#FF1C1C;border:1px solid #FF1C1C;">ColorPop</button><input type="checkbox" class="random-preset" data-preset="colorpop" title="Random"></div>
@@ -1803,7 +1804,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#D9B65B',
       shadowType: 'blur', shadowColor: '#000000', shadowSize: 8, shadowOpacity: 180,
       gradient: 'top-left', gradientOpacity: 160, gradientCoverage: 40,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 26, brandColor: '#D9B65B', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 26, brandColor: '#D9B65B', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     youtube: {
@@ -1812,7 +1813,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#FF0000',
       shadowType: 'outline', shadowColor: '#000000', shadowSize: 4, shadowOpacity: 255,
       gradient: 'none', gradientOpacity: 0, gradientCoverage: 0,
-      brand: 'INEMA TDS', brandFont: 'anton', brandSize: 28, brandColor: '#FF0000', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'anton', brandSize: 28, brandColor: '#FF0000', brandPosition: 'bottom-left',
       position: 'center-left'
     },
     clean: {
@@ -1821,7 +1822,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'false', accentColor: '#6366F1',
       shadowType: 'blur', shadowColor: '#000000', shadowSize: 6, shadowOpacity: 150,
       gradient: 'left', gradientOpacity: 120, gradientCoverage: 35,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#6366F1', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#6366F1', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     neon: {
@@ -1830,7 +1831,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#00F5FF',
       shadowType: 'blur', shadowColor: '#00F5FF', shadowSize: 10, shadowOpacity: 100,
       gradient: 'top-left', gradientOpacity: 180, gradientCoverage: 45,
-      brand: 'INEMA TDS', brandFont: 'bebas-neue', brandSize: 28, brandColor: '#00F5FF', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'bebas-neue', brandSize: 28, brandColor: '#00F5FF', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     fallback: {
@@ -1839,7 +1840,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'false', accentColor: '#6366F1',
       shadowType: 'outline', shadowColor: '#000000', shadowSize: 3, shadowOpacity: 255,
       gradient: 'none', gradientOpacity: 0, gradientCoverage: 0,
-      brand: 'INEMA TDS', brandFont: 'dejavu', brandSize: 24, brandColor: '#6366F1', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'dejavu', brandSize: 24, brandColor: '#6366F1', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     mrbeast: {
@@ -1848,7 +1849,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#FFD700',
       shadowType: 'outline', shadowColor: '#000000', shadowSize: 5, shadowOpacity: 255,
       gradient: 'none', gradientOpacity: 0, gradientCoverage: 0,
-      brand: 'INEMA TDS', brandFont: 'anton', brandSize: 30, brandColor: '#FFD700', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'anton', brandSize: 30, brandColor: '#FFD700', brandPosition: 'bottom-left',
       position: 'center-left'
     },
     techreview: {
@@ -1857,7 +1858,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#4FC3F7',
       shadowType: 'blur', shadowColor: '#0D47A1', shadowSize: 8, shadowOpacity: 160,
       gradient: 'top-left', gradientOpacity: 150, gradientCoverage: 45,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#4FC3F7', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#4FC3F7', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     tutorial: {
@@ -1866,7 +1867,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#4CAF50',
       shadowType: 'outline', shadowColor: '#1B5E20', shadowSize: 3, shadowOpacity: 220,
       gradient: 'top', gradientOpacity: 140, gradientCoverage: 35,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 26, brandColor: '#4CAF50', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 26, brandColor: '#4CAF50', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     breaking: {
@@ -1875,7 +1876,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#FF5722',
       shadowType: 'outline', shadowColor: '#000000', shadowSize: 4, shadowOpacity: 255,
       gradient: 'full-bottom', gradientOpacity: 200, gradientCoverage: 50,
-      brand: 'INEMA TDS', brandFont: 'anton', brandSize: 28, brandColor: '#FFEB3B', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'anton', brandSize: 28, brandColor: '#FFEB3B', brandPosition: 'bottom-left',
       position: 'bottom-left'
     },
     minimal: {
@@ -1884,16 +1885,16 @@ function applyThumbPreset(name) {
       highlightEnabled: 'false', accentColor: '#E0E0E0',
       shadowType: 'none', shadowColor: '#000000', shadowSize: 0, shadowOpacity: 0,
       gradient: 'left', gradientOpacity: 200, gradientCoverage: 50,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 22, brandColor: '#9E9E9E', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 22, brandColor: '#9E9E9E', brandPosition: 'bottom-left',
       position: 'center-left'
     },
-    cinematic: {
+    carckhetic: {
       font: 'montserrat-black', fontSize: 80, lastLineScale: 0, lineHeight: 88,
       tracking: 'tight', case: 'upper', textColor: '#F5A623', highlightColor: '#00C2C7',
       highlightEnabled: 'true', accentColor: '#F5A623',
       shadowType: 'blur', shadowColor: '#000000', shadowSize: 10, shadowOpacity: 200,
       gradient: 'top-left', gradientOpacity: 180, gradientCoverage: 50,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#F5A623', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#F5A623', brandPosition: 'bottom-left',
       position: 'bottom-left'
     },
     gradient: {
@@ -1902,7 +1903,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#8B00FF',
       shadowType: 'blur', shadowColor: '#4A0080', shadowSize: 8, shadowOpacity: 150,
       gradient: 'top-left', gradientOpacity: 160, gradientCoverage: 40,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#BF00FF', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#BF00FF', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     splitscreen: {
@@ -1911,7 +1912,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'false', accentColor: '#FFFFFF',
       shadowType: 'outline', shadowColor: '#000000', shadowSize: 4, shadowOpacity: 255,
       gradient: 'none', gradientOpacity: 0, gradientCoverage: 0,
-      brand: 'INEMA TDS', brandFont: 'anton', brandSize: 26, brandColor: '#FFFFFF', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'anton', brandSize: 26, brandColor: '#FFFFFF', brandPosition: 'bottom-left',
       position: 'center'
     },
     colorpop: {
@@ -1920,7 +1921,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#FF1C1C',
       shadowType: 'outline', shadowColor: '#000000', shadowSize: 3, shadowOpacity: 200,
       gradient: 'left', gradientOpacity: 140, gradientCoverage: 40,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#FF1C1C', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#FF1C1C', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     retro: {
@@ -1929,7 +1930,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#C45E26',
       shadowType: 'outline', shadowColor: '#3D2B1F', shadowSize: 3, shadowOpacity: 200,
       gradient: 'top-left', gradientOpacity: 120, gradientCoverage: 35,
-      brand: 'INEMA TDS', brandFont: 'dejavu', brandSize: 24, brandColor: '#C45E26', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'dejavu', brandSize: 24, brandColor: '#C45E26', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     '3dextrude': {
@@ -1938,7 +1939,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'false', accentColor: '#FFD700',
       shadowType: 'outline', shadowColor: '#4A2C00', shadowSize: 5, shadowOpacity: 255,
       gradient: 'top-left', gradientOpacity: 180, gradientCoverage: 45,
-      brand: 'INEMA TDS', brandFont: 'anton', brandSize: 28, brandColor: '#FFD700', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'anton', brandSize: 28, brandColor: '#FFD700', brandPosition: 'bottom-left',
       position: 'center-left'
     },
     glassmorphism: {
@@ -1947,7 +1948,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'false', accentColor: '#A855F7',
       shadowType: 'blur', shadowColor: '#3B82F6', shadowSize: 6, shadowOpacity: 80,
       gradient: 'top-left', gradientOpacity: 100, gradientCoverage: 50,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 22, brandColor: '#A855F7', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 22, brandColor: '#A855F7', brandPosition: 'bottom-left',
       position: 'center-left'
     },
     darkacademia: {
@@ -1956,7 +1957,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#8B6F47',
       shadowType: 'blur', shadowColor: '#1A0E08', shadowSize: 8, shadowOpacity: 180,
       gradient: 'top-left', gradientOpacity: 170, gradientCoverage: 50,
-      brand: 'INEMA TDS', brandFont: 'dejavu', brandSize: 22, brandColor: '#8B6F47', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'dejavu', brandSize: 22, brandColor: '#8B6F47', brandPosition: 'bottom-left',
       position: 'top-left'
     },
     boldoutline: {
@@ -1965,7 +1966,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'false', accentColor: '#FFFFFF',
       shadowType: 'outline', shadowColor: '#000000', shadowSize: 6, shadowOpacity: 255,
       gradient: 'none', gradientOpacity: 0, gradientCoverage: 0,
-      brand: 'INEMA TDS', brandFont: 'anton', brandSize: 28, brandColor: '#FFFFFF', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'anton', brandSize: 28, brandColor: '#FFFFFF', brandPosition: 'bottom-left',
       position: 'center-left'
     },
     elegantdark: {
@@ -1974,7 +1975,7 @@ function applyThumbPreset(name) {
       highlightEnabled: 'true', accentColor: '#C9B37E',
       shadowType: 'blur', shadowColor: '#000000', shadowSize: 8, shadowOpacity: 190,
       gradient: 'top-left', gradientOpacity: 170, gradientCoverage: 45,
-      brand: 'INEMA TDS', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#C9B37E', brandPosition: 'bottom-left',
+      brand: 'ARCKHÉ AI', brandFont: 'montserrat-extrabold', brandSize: 24, brandColor: '#C9B37E', brandPosition: 'bottom-left',
       position: 'top-left'
     }
   };
@@ -2370,7 +2371,7 @@ function filterLives() {
       <td>${cortesBadge}${reprocessBtn}</td>
       <td>${l.data_corte || l.data_publicacao || '-'}</td>
       <td style="cursor:pointer" onclick="goToClips('${l.video_id}')">${l.qtd_clips || '0'}</td>
-      <td style="cursor:pointer" onclick="goToClips('${l.video_id}')"><span style="color:${parseInt(l.clips_publicados||0) > 0 ? (parseInt(l.clips_publicados||0) >= parseInt(l.qtd_clips||0) ? '#10b981' : '#f59e0b') : 'var(--muted)'}">${l.clips_publicados || '0'}</span></td>
+      <td style="cursor:pointer" onclick="goToClips('${l.video_id}')"><span style="color:${parseInt(l.clips_publicados||0) > 0 ? (parseInt(l.clips_publicados||0) >= parseInt(l.qtd_clips||0) ? '#10b981' : '#6C67BD') : 'var(--muted)'}">${l.clips_publicados || '0'}</span></td>
       <td><span style="cursor:pointer;color:#ef4444;font-size:1.1em" onclick="deleteLiveFiles('${l.video_id}')" title="Deletar arquivos do disco">&#128465;</span></td>
     </tr>`;
   }).join('');
@@ -3326,7 +3327,7 @@ loadAll();
       <h3 style="color:var(--accent);margin-bottom:8px">v3.15.23</h3>
       <p style="color:var(--muted);margin-bottom:4px"><strong>Features:</strong></p>
       <ul style="margin:0 0 8px 20px;color:var(--text)">
-        <li>Design Thumb: aba completa com 20 presets (Premium, YouTube, Clean, Neon, MrBeast, Cinematic, Gradient, etc)</li>
+        <li>Design Thumb: aba completa com 20 presets (Premium, YouTube, Clean, Neon, MrBeast, Carckhetic, Gradient, etc)</li>
         <li>Design Thumb: preview ao vivo (escuro/claro) com texto customizavel</li>
         <li>Design Thumb: random presets com checkbox (sorteia estilo a cada publicacao)</li>
         <li>Design Thumb: borda/stroke no titulo (cor, espessura, toggle)</li>
@@ -3405,7 +3406,7 @@ loadAll();
       <p style="color:var(--muted);margin-bottom:4px"><strong>Features:</strong></p>
       <ul style="margin:0 0 8px 20px;color:var(--text)">
         <li>Config isolado por projeto</li>
-        <li>Canal destino INEMA TIA + yt-auth</li>
+        <li>Canal destino ARCKHÉ AI TIA + yt-auth</li>
         <li>Thumbnails doc</li>
       </ul>
       <p style="color:var(--muted);margin-bottom:4px"><strong>Bugs corrigidos:</strong></p>
