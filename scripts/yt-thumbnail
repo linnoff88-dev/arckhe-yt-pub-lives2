@@ -73,7 +73,7 @@ def _get_llm_chain():
         chain.append({'provider': 'piramyd', 'model': CHAT_MODEL, 'url': PIRAMYD_URL, 'api_key': PIRAMYD_API_KEY})
     return chain
 
-BRAND = os.environ.get('THUMB_BRAND', 'INEMA TDS')
+BRAND = os.environ.get('THUMB_BRAND', 'ARCKHÉ TDS')
 WIDTH = 1280
 HEIGHT = 720
 FONT_PATH = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
@@ -91,7 +91,7 @@ def hex_to_rgb(hex_color):
     hex_color = hex_color.lstrip('#')
     return tuple(int(hex_color[i:i+2], 16) for i in (0, 2, 4))
 
-DEFAULT_SYSTEM_PROMPT = """Voce e especialista na criacao de prompts para geracao de thumbnails de YouTube para o canal INEMA TDS (canal de tecnologia, programacao, IA e automacao).
+DEFAULT_SYSTEM_PROMPT = """Voce e especialista na criacao de prompts para geracao de thumbnails de YouTube para o canal ARCKHÉ TDS (canal de tecnologia, programacao, IA e automacao).
 
 Sua missao e transformar qualquer titulo de video em um prompt detalhado, otimizado para alta taxa de cliques (CTR) e pronto para uso em geradores de imagem.
 

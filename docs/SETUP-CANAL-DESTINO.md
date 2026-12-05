@@ -4,7 +4,7 @@ Documento de referencia do processo completo de configuracao do projeto `yt-pub-
 para publicar clips em um canal de destino diferente do canal de origem.
 
 - **Canal de origem** (lives): ARCKHÉ AI (`UC2QbQDyPKuHk93dwo5iq3Sw`)
-- **Canal de destino** (clips): ARCKHÉ AI TIA (`UCavuQHkxBSAZbzRoOm6Gq4g` / `@InemaTIA`)
+- **Canal de destino** (clips): ARCKHÉ AI TIA (`UCavuQHkxBSAZbzRoOm6Gq4g` / `@ARCKHéTIA`)
 - **Data**: 2026-03-16
 
 ---
